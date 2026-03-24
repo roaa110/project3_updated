@@ -9,11 +9,11 @@ class BottomNavBar extends StatelessWidget {
   final ValueChanged<int> onTap;
 
   static final _items = [
-    ('assets/images/home.png', 'Home'),
-    (Icons.location_on_outlined, 'Location'),
-    ('assets/images/Shop.png', 'Cart'),
-    (Icons.replay_rounded, 'Reorder'),
-    (Icons.person_outline_rounded, 'Profile'),
+    ('assets/images/Home.png', 'Home'),
+    ('assets/images/location.png', 'location'),
+    ('assets/images/Shop.png', 'shop'),
+    ('assets/images/reorder.png', 'reorder'),
+    ('assets/images/profile.png', 'profile'),
   ];
 
   @override
